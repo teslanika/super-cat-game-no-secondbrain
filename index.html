@@ -1,0 +1,33 @@
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pixel Mario-like — Level 1</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #1a1a2e;
+    color: #e8e8e8;
+    font-family: "Courier New", monospace;
+    overflow: hidden;
+  }
+  #wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    gap: 10px;
+  }
+  #game { image-rendering: pixelated; box-shadow: 0 0 0 4px #000, 0 10px 40px rgba(0,0,0,.6); }
+  .hint { font-size: 13px; opacity: .7; letter-spacing: 1px; }
+  .hint b { color: #ffd166; }
+</style>
+<div id="wrap">
+  <div id="game"></div>
+  <div class="hint">
+    <b>←</b>/<b>→</b> движение &nbsp;·&nbsp; <b>Z</b>/<b>Space</b> прыжок &nbsp;·&nbsp;
+    <b>Shift</b> бег &nbsp;·&nbsp; <b>R</b> рестарт
+  </div>
+</div>
+<script src="vendor/phaser.min.js"></script>
+<script src="src/game.js"></script>
