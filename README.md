@@ -1,8 +1,8 @@
 # Super Cat Game — Pixel Mario-like, Level 1
 
-A tiny Mario-like platformer built with [Phaser 3](https://github.com/phaserjs/phaser).
-All sprites are generated at runtime from pixel grids — no external image assets,
-no build step. Just open `index.html` (or play it on GitHub Pages).
+A tiny Mario-like platformer built with [Phaser 3](https://github.com/phaserjs/phaser) —
+but the hero is a **cat** 🐱. All sprites are generated at runtime from pixel grids —
+no external image assets, no build step. Just open `index.html` (or play it on GitHub Pages).
 
 ## Controls
 - **← / →** — move
